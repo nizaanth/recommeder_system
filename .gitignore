@@ -1,0 +1,31 @@
+# These are some examples. You may update it based on your requirements.
+# DO NOT FORGET to add datasets folders here!
+
+#Notebooks' checkpoints
+.ipynb_checkpoints
+
+#bytecodes
+__pycache__
+
+#videos
+*.m4v
+
+
+
+
+# Environments
+.venv/
+venv/
+
+# Visual Studio Code 
+.vscode
+
+# Folders
+# data files
+/data/
+/app_data/
+*.zip
+*.csv
+*.joblib
+
+
