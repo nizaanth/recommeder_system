@@ -21,11 +21,9 @@ venv/
 .vscode
 
 # Folders
+
+
 # data files
-/data/
-/app_data/
-*.zip
-*.csv
 *.joblib
 
 
